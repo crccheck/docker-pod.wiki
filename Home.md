@@ -1,5 +1,12 @@
 Welcome to the docker-pod wiki!
 
+## Base boxes
+```
+# latest lts ubuntu
+FROM ubuntu:14:04
+# latest debian stable
+FROM debian:wheezy
+```
 
 ## Python 2
 ```
@@ -17,6 +24,8 @@ RUN pip install --upgrade pip
 ## Silence
 
 ```
+RUN apt-get update -qq
+RUN apt get install <package> > /dev/null
 RUN pip install --quiet -r /app/requirements.txt
 RUN npm config set color false; \
   npm config set loglevel warn
