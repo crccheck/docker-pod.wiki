@@ -2,8 +2,10 @@ Welcome to the docker-pod wiki!
 
 ## Base boxes
 ```
-# latest lts ubuntu
-FROM ubuntu:14:04
+# latest lts ubuntu: trusty
+FROM ubuntu:14.04
+# previous lts, precise
+FROM ubuntu:12.04
 # latest debian stable
 FROM debian:wheezy
 ```
@@ -21,7 +23,7 @@ RUN pip install --upgrade pip
   libpq-dev libgeo-dev
 ```
 
-## Silence
+## Silence is golden
 
 ```
 RUN apt-get update -qq
