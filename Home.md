@@ -61,6 +61,6 @@ A common entrypoint pattern:
 ```
 # fix permissions
 chown -R mysql:mysql /data
-# execute CMD
+# continue to execute CMD as if this entrypoint were not here
 exec "$@"
 ```
