@@ -39,10 +39,11 @@ RUN npm config set color false; \
   npm config set loglevel warn
 ```
 
-Installing Stuff
+Installing stuff
 ----------------
 
 ### Bower
+Silence the warning bower gives when installing as `root`.
 ```
 bower install --allow-root
 ```
