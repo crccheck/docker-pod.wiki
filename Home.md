@@ -54,3 +54,13 @@ Don't install RI or RDoc output to speed up installation. You *could* have a `.g
 ```
 gem install --no-ri --no-rdoc
 ```
+
+Entrypoints
+-----------
+A common entrypoint pattern:
+```
+# fix permissions
+chown -R mysql:mysql /data
+# execute CMD
+exec "$@"
+```
