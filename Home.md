@@ -1,6 +1,8 @@
-Welcome to the docker-pod wiki!
+My "best practices"
+===================
 
-## Base boxes
+Base boxes
+----------
 ```
 # latest lts ubuntu: trusty
 FROM ubuntu:14.04
@@ -10,20 +12,24 @@ FROM ubuntu:12.04
 FROM debian:wheezy
 ```
 
-## Python 2
+Python 2.7
+----------
 ```
 RUN DEBIAN_FRONTEND=noninteractive apt-get install -y \
   python2.7 python-dev python-pip
-# the ubuntu/debian version of pip is buggy
-RUN pip install --upgrade pip
+# the ubuntu/debian version of pip is buggy so install the latest sane pip
+RUN pip install --upgrade pip<6.0
 ```
 
-## Postgres/postgis python client
+Postgresql/PostGIS Python client
+--------------------------------
 ```
   libpq-dev libgeo-dev
 ```
 
-## Silence is golden
+Silence is golden
+-----------------
+Chatty output can make it difficult to see what's happening when you're debugging the Docker build process.
 
 ```
 RUN apt-get update -qq
@@ -39,4 +45,11 @@ Installing Stuff
 ### Bower
 ```
 bower install --allow-root
+```
+
+### Ruby gems
+
+Don't install RI or RDoc output to speed up installation. You *could* have a `.gemrc` but that's an extra step.
+```
+gem install --no-ri --no-rdoc
 ```
