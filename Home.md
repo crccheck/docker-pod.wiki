@@ -6,7 +6,7 @@ Base boxes
 ```
 # latest lts ubuntu: trusty
 FROM ubuntu:14.04
-# previous lts, precise
+# previous lts: precise
 FROM ubuntu:12.04
 # latest debian stable
 FROM debian:wheezy
@@ -18,13 +18,13 @@ Python 2.7
 RUN DEBIAN_FRONTEND=noninteractive apt-get install -y \
   python2.7 python-dev python-pip
 # the ubuntu/debian version of pip is buggy so install the latest sane pip
-RUN pip install --upgrade pip<6.0
+RUN pip install --upgrade "pip<6.0"
 ```
 
 Postgresql/PostGIS Python client
 --------------------------------
 ```
-  libpq-dev libgeo-dev
+RUN apt-get install -y libpq-dev libgeo-dev > /dev/null
 ```
 
 Silence is golden
