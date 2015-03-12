@@ -3,6 +3,7 @@ My "best practices"
 
 Base boxes
 ----------
+For Ubuntu machines, I always specify a version number. This is because it's more obvious 14.04 is newer than 12.04, over trusty is newer than precise.
 ```
 # latest lts ubuntu: trusty
 FROM ubuntu:14.04
