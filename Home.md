@@ -25,7 +25,7 @@ RUN pip install --upgrade "pip<6.0"
 Postgresql/PostGIS Python client
 --------------------------------
 ```
-RUN apt-get install -y libpq-dev libgeo-dev > /dev/null
+RUN apt-get install -y libpq-dev libgeos-dev > /dev/null
 ```
 
 Silence is golden
