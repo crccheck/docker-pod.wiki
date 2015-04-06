@@ -13,8 +13,10 @@ FROM ubuntu:12.04
 FROM debian:wheezy
 ```
 
-Python 2.7
-----------
+Package Requirements
+--------------------
+
+### Python 2.7
 ```
 RUN DEBIAN_FRONTEND=noninteractive apt-get install -y \
   python2.7 python-dev python-pip
@@ -22,10 +24,14 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get install -y \
 RUN pip install --upgrade "pip<6.0"
 ```
 
-Postgresql/PostGIS Python client
---------------------------------
+### Postgresql/PostGIS Python client
 ```
 RUN apt-get install -y libpq-dev libgeos-dev > /dev/null
+```
+
+### Node
+```
+nodejs nodejs-legacy npm
 ```
 
 Silence is golden
