@@ -11,6 +11,8 @@ FROM ubuntu:14.04
 FROM ubuntu:12.04
 # latest debian stable
 FROM debian:wheezy
+# latest alpine https://registry.hub.docker.com/u/library/alpine/
+FROM alpine:3.1
 ```
 
 Package Requirements
