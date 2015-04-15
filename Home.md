@@ -36,6 +36,7 @@ libpq-dev libgeos-dev
 ```
 nodejs nodejs-legacy npm
 ```
+If you need a newer node, check out https://github.com/joyent/docker-node
 
 Silence is golden
 -----------------
