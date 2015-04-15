@@ -11,6 +11,8 @@ FROM ubuntu:14.04
 FROM ubuntu:12.04
 # latest debian stable
 FROM debian:wheezy
+# phusion baseimage if you want runit
+FROM phusion/baseimage:0.9.16
 # latest alpine https://registry.hub.docker.com/u/library/alpine/
 FROM alpine:3.1
 ```
@@ -20,7 +22,6 @@ Package Requirements
 
 ### Python 2.7
 ```
-RUN DEBIAN_FRONTEND=noninteractive apt-get install -y \
   python2.7 python-dev python-pip
 # the ubuntu/debian version of pip is buggy so install the latest sane pip
 RUN pip install --upgrade "pip<6.0"
@@ -28,7 +29,7 @@ RUN pip install --upgrade "pip<6.0"
 
 ### Postgresql/PostGIS Python client
 ```
-RUN apt-get install -y libpq-dev libgeos-dev > /dev/null
+libpq-dev libgeos-dev
 ```
 
 ### Node
@@ -42,14 +43,20 @@ Chatty output can make it difficult to see what's happening when you're debuggin
 
 ```
 RUN apt-get update -qq
-RUN apt get install <package> > /dev/null
+RUN apt get install -y <package> > /dev/null
 RUN pip install --quiet -r /app/requirements.txt
 RUN npm config set color false; \
   npm config set loglevel warn
+RUN npm install > /dev/null
 ```
 
 Installing stuff
 ----------------
+
+### Grunt
+```
+RUN npm install -g grunt-cli --no-color
+```
 
 ### Bower
 Silence the warning bower gives when installing as `root`.
