@@ -12,6 +12,7 @@ FROM ubuntu:12.04
 # latest debian stable
 FROM debian:wheezy
 # phusion baseimage if you want runit
+# phusion is based on ubuntu 14.04 trusty
 FROM phusion/baseimage:0.9.16
 # latest alpine https://registry.hub.docker.com/u/library/alpine/
 FROM alpine:3.1
