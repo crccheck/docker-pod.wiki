@@ -45,7 +45,7 @@ Chatty output can make it difficult to see what's happening when you're debuggin
 
 ```
 RUN apt-get update -qq
-RUN apt get install -y <package> > /dev/null
+RUN DEBIAN_FRONTEND=noninteractive apt-get install -y <package> > /dev/null
 RUN pip install --quiet -r /app/requirements.txt
 RUN npm config set color false; \
   npm config set loglevel warn
