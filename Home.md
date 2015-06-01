@@ -32,6 +32,14 @@ RUN pip install --upgrade "pip<6.0"
 ```
 libpq-dev libgeos-dev
 ```
+### MySQL
+```
+libmysqlclient-dev
+```
+### LXML
+```
+libxml2-dev libxslt1-dev
+```
 
 ### Node
 ```
