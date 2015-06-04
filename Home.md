@@ -18,6 +18,20 @@ FROM phusion/baseimage:0.9.16
 FROM alpine:3.1
 ```
 
+Apt (Debian/Ubuntu)
+-------------------
+Always update, and always clean
+```
+RUN apt-get -qq update && \
+  DEBIAN_FRONTEND=noninteractive apt-get -y install \
+  <your packages> \
+  > /dev/null \
+  && apt-get clean && rm -rf /var/lib/apt/lists/*
+```
+You should **always** `apt-get update` in your `Dockerfile`. If you rely on the base image
+to have updated information, you're going to have a bad time. And since any descendent boxes will need to `apt-get update`, there's no point keeping that information in the container.
+
+
 Package Requirements
 --------------------
 
