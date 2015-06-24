@@ -43,6 +43,11 @@ Package Requirements
 RUN pip install --upgrade "pip<6.0"
 ```
 
+Pip v7 isn't bad, If you use it, make sure to add the `--disable-pip-version-check` flag like:
+```
+RUN pip install --quiet --disable-pip-version-check -r requirements.txt
+```
+
 ### Postgresql/PostGIS Python client
 ```
 libpq-dev libgeos-dev
