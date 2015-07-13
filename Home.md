@@ -40,6 +40,7 @@ Package Requirements
 ```
   python2.7 python-dev python-pip
 # the ubuntu/debian version of pip is buggy so install the latest sane pip
+RUN pip install --upgrade pip
 RUN pip install --upgrade "pip<6.0"
 ```
 
