@@ -33,6 +33,14 @@ RUN apt-get -qq update && \
 You should **always** `apt-get update` in your `Dockerfile`. If you rely on the base image
 to have updated information, you're going to have a bad time. And since any descendent boxes will need to `apt-get update`, there's no point keeping that information in the container. It also ends up saving about 20 megs.
 
+Apk (Alpine)
+------------
+```
+RUN apk add --update \
+      <your packages> \
+      && rm -rf /var/cache/apk/*
+```
+http://pkgs.alpinelinux.org/packages
 
 Package Requirements
 --------------------
