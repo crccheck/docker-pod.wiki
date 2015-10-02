@@ -72,10 +72,8 @@ libxml2-dev libxslt1-dev
 ```
 
 ### Node
-```
-nodejs nodejs-legacy npm
-```
-If you need a newer node, check out https://github.com/joyent/docker-node
+I follow what the official node does since it give a modern `node` and `npm`:
+https://github.com/nodejs/docker-node/blob/master/4.1/Dockerfile
 
 Silence is golden
 -----------------
