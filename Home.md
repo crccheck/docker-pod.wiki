@@ -43,6 +43,9 @@ Package Requirements
 --------------------
 
 ### Python 2.7
+
+TODO how to make sure to get Python > 2.7.6?
+
 ```
   python2.7 python-dev python-pip
 # the ubuntu/debian version of pip is buggy so install the latest sane pip
@@ -54,6 +57,10 @@ Pip v7 isn't bad, If you use it, make sure to add the `--disable-pip-version-che
 ```
 RUN pip install --quiet --disable-pip-version-check -r requirements.txt
 ```
+
+### Python 3
+
+TODO
 
 ### Postgresql/PostGIS Python client
 ```
@@ -70,7 +77,7 @@ libxml2-dev libxslt1-dev
 
 ### Node
 I follow what the official node does since it give a modern `node` and `npm`:
-https://github.com/nodejs/docker-node/blob/master/4.1/Dockerfile
+https://github.com/nodejs/docker-node/blob/master/5.2/Dockerfile
 
 Silence is golden
 -----------------
