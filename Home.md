@@ -33,9 +33,8 @@ to have updated information, you're going to have a bad time. And since any desc
 Apk (Alpine)
 ------------
 ```
-RUN apk add --update \
-      <your packages> \
-      && rm -rf /var/cache/apk/*
+RUN apk add --no-cache \
+      <your packages>
 ```
 http://pkgs.alpinelinux.org/packages
 
