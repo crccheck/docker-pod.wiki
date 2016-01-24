@@ -10,9 +10,9 @@ FROM ubuntu:14.04
 # previous lts: precise
 FROM ubuntu:12.04
 # latest debian stable
-FROM debian:wheezy
+FROM debian:jessie
 # Alpine is a nice minimal base image
-FROM alpine:3.2
+FROM alpine:3.3
 ```
 * latest alpine https://registry.hub.docker.com/u/library/alpine/
 
