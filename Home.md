@@ -36,7 +36,7 @@ Apk (Alpine)
 RUN apk add --no-cache \
       <your packages>
 ```
-http://pkgs.alpinelinux.org/packages
+https://pkgs.alpinelinux.org/packages
 
 Package Requirements
 --------------------
