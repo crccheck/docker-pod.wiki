@@ -76,7 +76,7 @@ libxml2-dev libxslt1-dev
 
 ### Node
 I follow what the official node does since it give a modern `node` and `npm`:
-https://github.com/nodejs/docker-node/blob/master/5.2/Dockerfile
+https://github.com/nodejs/docker-node/
 
 Silence is golden
 -----------------
